@@ -2,7 +2,7 @@
 
 Code and results for the paper
 
-> P. Verma, P. Biswas, Y. Chhabra, H. Kaur, "Q-BioFuse: A Tiered Quantum-Safe Framework for Multimodal Biometric Authentication in Edge-IoT Networks."
+> Anonymous, "Q-BioFuse: A Tiered Quantum-Safe Framework for Multimodal Biometric Authentication in Edge-IoT Networks."
 
 The repository reproduces every number in the paper's evaluation (Section VI):
 
@@ -144,7 +144,7 @@ Open `qbiofuse_colab.ipynb` and run the cells from top to bottom; a T4 GPU speed
 
 ```
 @inproceedings{verma_qbiofuse,
-  author = {Palak Verma and Prantik Biswas and Yogita Chhabra and Harkeerat Kaur},
+  author = {Anonymous},
   title  = {Q-BioFuse: A Tiered Quantum-Safe Framework for Multimodal Biometric
             Authentication in Edge-IoT Networks},
   year   = {2026}
