@@ -1,0 +1,18 @@
+# datasets, weights and intermediate files (not redistributed)
+lfw/
+fp/
+fp_preview/
+deepprint_weights/
+flx_repo/
+*.npz
+*.pyt
+*.pth
+*.pt
+# generated outputs (paper results are kept in results/)
+/biometric_results.json
+/qkd_results.json
+/latency_results.json
+qkd_*.pdf
+qkd_*.png
+__pycache__/
+.ipynb_checkpoints/

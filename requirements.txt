@@ -1,0 +1,11 @@
+numpy
+matplotlib
+cryptography
+pqcrypto==1.0.0
+# face extraction
+insightface
+onnxruntime
+opencv-python
+# fingerprint extraction (also needs flx on PYTHONPATH, see README)
+torch
+torchvision
