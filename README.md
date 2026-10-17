@@ -140,13 +140,3 @@ Open `qbiofuse_colab.ipynb` and run the cells from top to bottom; a T4 GPU speed
 - LFW may overlap ArcFace's training identities, so the face results are likely optimistic.
 - FRR at FAR = 0.1% rests on about 52 impostor comparisons per pairing, so it is noisy.
 
-## Citation
-
-```
-@inproceedings{verma_qbiofuse,
-  author = {Anonymous},
-  title  = {Q-BioFuse: A Tiered Quantum-Safe Framework for Multimodal Biometric
-            Authentication in Edge-IoT Networks},
-  year   = {2026}
-}
-```
